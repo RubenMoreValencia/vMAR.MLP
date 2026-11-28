@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.21)
+project(vMARMLPConsumer LANGUAGES C)
+set(CMAKE_C_STANDARD 23)
+find_package(vMARMLP CONFIG REQUIRED)
+add_executable(vmar_mlp_consumer main.c)
+target_link_libraries(vmar_mlp_consumer PRIVATE vmar::mlp)

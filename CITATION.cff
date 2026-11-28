@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software when using vMAR.MLP."
+title: "vMAR.MLP: Differential multilayer neural models for DSNeuralRNAS"
+type: software
+authors:
+  - family-names: More Valencia
+    given-names: Rubén Alexander
+license: MIT
+version: 0.1.2
+abstract: "Configurable C23 multilayer networks with differential learning, traceable memory/control, decision evaluation and temporal windows."

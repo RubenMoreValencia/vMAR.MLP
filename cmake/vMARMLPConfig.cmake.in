@@ -1,0 +1,6 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(vMAR CONFIG)
+include("${CMAKE_CURRENT_LIST_DIR}/vMARMLPTargets.cmake")
+check_required_components(vMARMLP)

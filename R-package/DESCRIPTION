@@ -1,0 +1,15 @@
+Package: vMAR.MLP
+Type: Package
+Title: Observable Neural Networks Based on Differential Dynamics
+Version: 0.1.3
+Authors@R: person("Rubén Alexander", "More Valencia", role = c("aut", "cre"), email = "ruben@example.org")
+Description: Experimental mathematical reference for multilayer neural networks
+    with multiple outputs, analytical gradients and Euler or RK4 learning
+    trajectories. Differential integration uses vMAR.Core.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: vMAR.Core
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

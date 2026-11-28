@@ -1,0 +1,17 @@
+build*/
+cmake-build*/
+.idea/
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+.DS_Store
+__pycache__/
+*.pyc
+*.egg-info/
+.Rhistory
+.RData
+.Rproj.user/
+dist/
+*.Rcheck/
